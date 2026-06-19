@@ -1,0 +1,4 @@
+Valores de los datos 
+Dato 1: 5
+Dato 2: 8
+Resultado: 0.625

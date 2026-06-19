@@ -1,0 +1,74 @@
+--- SISTEMA ---
+Base de datos iniciada sin registros previos.
+--------------------------------------
+
+Tipo: Grafo No Dirigido
+Nodos: 8
+Aristas: 5
+rutas:
+  conjunto de conecciones
+  {{conexionNodo2Nodo
+    nodoInicial           0
+    nodoFinal             5
+    aristaConexion        a4
+    tiempo                2
+    costo                 43
+  },{conexionNodo2Nodo
+    nodoInicial           1
+    nodoFinal             6
+    aristaConexion        a0
+    tiempo                9
+    costo                 20
+  },{conexionNodo2Nodo
+    nodoInicial           1
+    nodoFinal             7
+    aristaConexion        a3
+    tiempo                7
+    costo                 19
+  },{conexionNodo2Nodo
+    nodoInicial           2
+    nodoFinal             3
+    aristaConexion        a6
+    tiempo                10
+    costo                 59
+  },{conexionNodo2Nodo
+    nodoInicial           5
+    nodoFinal             7
+    aristaConexion        a5
+    tiempo                5
+    costo                 47
+  }
+  }
+--------------------------------------
+
+Tipo: Arbol Binario
+Nodos: 4
+Aristas: 3
+rutas:
+  conjunto de conecciones
+  {{conexionNodo2Nodo
+    nodoInicial           95
+    nodoFinal             12
+    aristaConexion        arb1
+    tiempo                5
+    costo                 39
+  },{conexionNodo2Nodo
+    nodoInicial           12
+    nodoFinal             11
+    aristaConexion        arb2
+    tiempo                9
+    costo                 24
+  },{conexionNodo2Nodo
+    nodoInicial           11
+    nodoFinal             1
+    aristaConexion        arb3
+    tiempo                7
+    costo                 37
+  }
+  }
+--------------------------------------
+
+--- FIN DE SESIÓN ---
+El usuario cerró el sistema.
+--------------------------------------
+
